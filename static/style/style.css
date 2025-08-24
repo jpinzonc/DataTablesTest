@@ -1,0 +1,63 @@
+
+#formated_Table {
+    border-collapse: collapse; 
+    border-spacing: 0;
+    border-radius: 20px; /* Adjust the value for desired roundness */
+}
+#formated_Table tr:nth-child(odd) {
+    background-color: #0735ec; /* Light gray for odd rows */
+}
+#formated_Table tr:nth-child(odd) .dtfc-fixed-start {
+    background-color: #0735ec; /* Light gray for odd rows */ 
+}
+
+#formated_Table tr:nth-child(odd) .dtfc-fixed-end {
+    background-color: #0735ec; /* Light gray for odd rows */ 
+}
+#formated_Table  tr:last-child td:first-child {
+    border-bottom-left-radius: 20px
+}
+#formated_Table tr:nth-child(even) {
+    background-color: #08a7f1; /* White for even rows */
+}
+#formated_Table tr:nth-child(even) .dtfc-fixed-start  {
+    background-color: #08a7f1; /* Light gray for odd rows */
+}
+#formated_Table tr:nth-child(even) .dtfc-fixed-end  {
+    background-color: #08a7f1; /* Light gray for odd rows */
+}
+#formated_Table  tr:last-child td:last-child {
+    border-bottom-right-radius: 20px; /* Adjust the radius as needed */
+    /* Add other styling for the cell, e.g., background-color, border */
+}
+/* Ensure that the demo table scrolls */
+th, td { 
+    white-space: nowrap;     
+}
+#formated_Table_Header  th {
+    background-color: #050113 !important;
+    color: #eaecd9 !important;;
+    font-weight: bold; /* Bold text */
+    text-align: center; /* Center align text */
+    padding: 8px; /* Add padding around content */
+}
+#formated_Table_Header th:first-child{
+     border-top-left-radius: 20px !important;
+}
+#formated_Table_Header th:last-child{
+     border-top-right-radius: 20px !important;
+}
+div.dataTables_wrapper {
+    width: 800px;
+    margin: 0 auto;
+}
+th{background-color: red;}
+
+        .container {
+            width: 80%; /* Set the div's width to 80% of its parent (body) */
+            max-width: 900px; /* Optional: Set a maximum width for larger screens */
+            margin: 0 auto; /* Center the div horizontally */
+            border: 1px solid #ccc;
+            padding: 15px;
+            box-sizing: border-box; /* Include padding and border in the element's total width */
+        }

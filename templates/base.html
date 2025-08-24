@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <link defer rel="stylesheet" href="{{ url_for('static', filename='style/style.css') }}"> 
+<script defer src="{{ url_for('static', filename='javascript/javascript.js') }}"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+<script defer src="https://cdn.datatables.net/2.3.3/js/dataTables.js"></script>
+<script defer src="https://cdn.datatables.net/fixedcolumns/5.0.4/js/dataTables.fixedColumns.js"></script>
+<script defer src="https://cdn.datatables.net/fixedcolumns/5.0.4/js/fixedColumns.dataTables.js"></script>
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.3/css/dataTables.dataTables.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/fixedcolumns/5.0.4/css/fixedColumns.dataTables.css"> 
+
+<body>
+{% block body %}
+{% endblock %}
+</body>
+</html>
